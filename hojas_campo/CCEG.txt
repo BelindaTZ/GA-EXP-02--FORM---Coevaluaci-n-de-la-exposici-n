@@ -1,0 +1,28 @@
+CCEG — T6: Servicios y microservicios SOAP/REST
+Fecha: 03/12/2026
+Horario referencial: 08:00–08:30
+Procedencia: notas digitales proporcionadas por la evaluadora, organizadas posteriormente.
+
+Kevin
+- Explicación inicial de la arquitectura del microservicio del PFC: consulta de turnos RTV.
+- Teoría inicial breve, pero suficiente según los apuntes.
+- Presentación en vivo del sistema, muestra del controlador y explicación breve del código. Implementación parcial.
+- Servidor en una ventana aparte, con detalle de petición y respuesta.
+- Explicación de teoría durante la práctica y al final sobre REST. Uso de Docker.
+
+Calderón
+- Verificación mediante SOAP. Teoría inicial breve; faltó contextualizar el sistema de la práctica.
+- Diagrama de distribución de un servicio de consulta propuesto para el PFC.
+- Código en diapositiva y explicación de soap.py.
+- Ejecución en terminal con verificaciones exitosas.
+- Al final explicó el sistema y la razón de utilizar consultas para verificar documentos y títulos.
+
+Emanuel
+- Validación SOAP de reservas de laboratorio del sistema CLAB.
+- Explicación del diagrama de microservicio propuesto y del servicio de reservas; faltó contextualizar el sistema.
+- Solicitud Res 123. Ejemplos de reserva completa e incompleta.
+- Levantamiento de nodos y primera petición sin hora de fin.
+- Validación de campos con acuse y retroalimentación de hora de fin obligatoria.
+- Faltó ampliar la teoría.
+
+Observaciones adicionales comunicadas por la evaluadora: participación sin inconvenientes entre integrantes y bibliografía básica.

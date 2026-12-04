@@ -1,0 +1,13 @@
+GGHL — T7: Computación paralela
+Fecha: 26/11/2026
+Horario: 08:30–09:00
+Procedencia: reconstrucción posterior a partir del informe anterior; no corresponde al registro original perdido.
+
+- Explicación teórica y ejemplo visual de ejecución paralela.
+- Comparación de tiempos de ejecución y resultados.
+- Roger explicó código mediante una imagen en la diapositiva 8, sin ejecutarlo en esa parte.
+- Bryan explicó el código y la lógica del ejercicio, sin introducir previamente el contexto del PFC.
+- Participaron Roger, Bryan y Diego; un cuarto integrante estuvo ausente.
+- Faltó abordar hilos y sincronización con una práctica.
+- Recomendación: aplicar computación paralela cuando el tiempo de ejecución sea crítico.
+- Pocas referencias visibles, según el informe anterior.

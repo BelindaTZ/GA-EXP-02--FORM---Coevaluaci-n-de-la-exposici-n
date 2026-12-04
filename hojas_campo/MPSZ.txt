@@ -1,0 +1,37 @@
+MPSZ — T5: Mensajería Pub/Sub, MQTT y JMS
+Fecha: 03/12/2026
+Horario referencial: 09:00–09:30
+Procedencia: notas digitales proporcionadas por la evaluadora, organizadas posteriormente.
+
+Mario Zambrano
+- Diagrama breve de arquitectura del sistema y explicación teórica inicial.
+- Servicio elegido: creación de solicitudes del sistema de gestión de refuerzos académicos (SGRA).
+- Implementación de una sección del sistema mediante Docker. Demostración en terminal con Mosquitto y sgra-notificaciones.
+- Cada solicitud enviada generó una notificación a los involucrados.
+- Propuesta de broker para eventos de notificaciones, auditoría e indicadores.
+- Segunda práctica con una copia del SGRA. Explicación detallada de código, archivos y teoría aplicada.
+- Ejecución y verificación exitosa mediante la terminal de la primera práctica.
+- Prueba de caída y recuperación del broker. Ejemplos con el mismo identificador lógico.
+- Explicación de independencia. Prácticas con identificador escrito en código y obtenido del servicio.
+- Prueba de integración entre prácticas mediante terminal. Conclusiones de Pub/Sub y recomendaciones para el PFC.
+
+Manotoa
+- Teoría de MQTT y diagrama explicativo de su relación con IoT.
+- Práctica con Mosquitto y sistema de demostración de CLAB.
+- Contextualización breve del PFC. No explicó código ni archivos en profundidad.
+
+Tercer integrante (nombre no registrado)
+- Jakarta JMS y proveedor de mensajería. Explicación mediante diagrama.
+- Contexto del sistema de práctica y teoría aplicada.
+- Ejemplo exitoso mediante terminal, sin explicar código ni archivos.
+- Explicación de autorización REST y propuesta de difusión.
+
+Silva
+- Teoría básica de AMQP y RabbitMQ. Contextualización breve del proyecto.
+- Servicio de postulación aprobada.
+- Comparación de JMS, MQTT y AMQP. Recomendaciones y conclusiones.
+- Práctica de auditoría y postulación mediante interfaz de RabbitMQ.
+- Verificación exitosa ante caída gracias al broker, según los apuntes.
+- Explicación de la práctica sin profundizar en código ni archivos.
+
+Observaciones adicionales comunicadas por la evaluadora: participación sin inconvenientes entre integrantes y bibliografía básica.

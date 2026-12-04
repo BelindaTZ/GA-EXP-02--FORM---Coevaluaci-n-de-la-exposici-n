@@ -1,0 +1,35 @@
+EJPZ — T4: Sockets TCP/UDP y WebSockets
+Fecha: 03/12/2026
+Horario referencial: 08:30–09:00
+Procedencia: notas digitales proporcionadas por la evaluadora, organizadas posteriormente.
+
+España
+- Presentación inicial del proyecto de bolsa de empleo y estadísticas.
+- Explicación teórica básica de TCP y UDP. Se apoyó en las diapositivas y leyó parte de ellas.
+- Explicación del servicio adaptado y de la función de dos archivos (UDP y WebSocket), sin detallar el código.
+- Reafirmación de teoría durante la ejecución en terminal. Demostración sencilla en el navegador con retroalimentación.
+
+Jeremy
+- Modelos de comunicación y arquitectura del sistema con peticiones REST y TCP.
+- Ping-pong para verificar actividad de nodos.
+- Explicación de REST síncrono y WebSocket aplicado al proyecto.
+- Servicio elegido: aceptar una oferta laboral.
+- Explicación superficial del código de dos servicios Java.
+- Práctica integrada en el sistema y verificación mediante inspección del navegador.
+
+Heiner
+- Transparencia de distribución: acceso unificado, ubicación oculta y concurrencia activa.
+- Aplicación breve al proyecto, con ejemplos relacionados con datos y base de datos.
+- Fallos explícitos mencionados como no aplicados.
+- Explicación de CAP y PACELC. Prioridades: consistencia y, en PACELC, latencia y consistencia.
+- Lectura parcial de diapositivas.
+- Práctica explicada mediante terminal, sin detallar código ni archivos. Pruebas de PostgreSQL integradas al sistema.
+
+Paca
+- Tolerancia a fallos: ping-pong, aislamiento y backoff exponencial.
+- Simulación de petición del cliente con caída del servidor y reintentos de conexión.
+- Terminal y página con logs y detalles de respuesta; no explicó código ni archivos intermediarios.
+- Comparación con LinkedIn y el PFC. Lecciones aprendidas y conclusiones.
+- Utilizó las diapositivas principalmente como guía.
+
+Observaciones adicionales comunicadas por la evaluadora: participación sin inconvenientes entre integrantes y bibliografía básica.
